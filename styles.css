@@ -1,0 +1,33 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: rgb(198, 168, 226);
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #53024d;
+    color: aliceblue;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: rgba(18, 15, 175, 0.333);
+}
+
+ul{
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #007bff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+}
